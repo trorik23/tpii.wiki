@@ -1,5 +1,5 @@
 Informacion:
-* Tutorial webserver + bootstrap + SPIFF + JSON:
+* Tutorial webserver + bootstrap + SPIFFS + JSON:
     * [WebServer](https://diyprojects.io/esp8266-web-server-tutorial-create-html-interface-connected-object/#.WcQMOzCGPMU)
     * [Boostrap](https://diyprojects.io/bootstrap-create-beautiful-web-interface-projects-esp8266/#.WcQMUzCGPMU)
     * [WebServer+SPIFFS](https://diyprojects.io/esp8266-web-server-part-1-store-web-interface-spiffs-area-html-css-js/#.WcQJfzCGPMU)
