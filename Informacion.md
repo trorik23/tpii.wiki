@@ -10,3 +10,7 @@
     * [JS y CSS](https://techtutorialsx.com/2016/10/15/esp8266-http-server-serving-html-javascript-and-css/)
 * [WebInterface resumido](http://philipp.stiller.cc/blog/esp8266-webinterface)
 * [Lindo manual de ESP](https://tttapa.github.io/ESP8266/Chap01%20-%20ESP8266.html) con cosas como: conectarse a WiFi, DNS, HTTP, WebServer, SPIFFS, subir archivos,OTA, WebSockets
+* Optimizacion del servidor y SPIFFS
+    * https://tinkerman.cat/optimizing-files-for-spiffs-with-gulp/#lightbox-gallery-CUkK/1/
+    * https://tttapa.github.io/ESP8266/Chap11%20-%20SPIFFS.html
+    * https://github.com/esp8266/Arduino/blob/master/libraries/ESP8266WebServer/examples/FSBrowser/FSBrowser.ino
